@@ -1,0 +1,512 @@
+[
+  {
+    "state_id": 1,
+    "state_name": "ကယား",
+    "cities": [
+      {
+        "city_id": 1,
+        "city_name": "ကယား",
+        "townships": [
+          { "township_id": 1, "township_name": "ဖရူဆို" },
+          { "township_id": 2, "township_name": "ဖားဆောင်း" },
+          { "township_id": 3, "township_name": "ဘော်လခဲ" },
+          { "township_id": 4, "township_name": "မယ်စဲ" },
+          { "township_id": 5, "township_name": "ရှားတော" }
+        ]
+      }
+    ]
+  },
+  {
+    "state_id": 2,
+    "state_name": "ကရင်",
+    "cities": [
+      {
+        "city_id": 1,
+        "city_name": "ကရင်",
+        "townships": [
+          { "township_id": 1, "township_name": "ကော့ကရိတ်" },
+          { "township_id": 2, "township_name": "ကြာအင်းဆိပ်ကြီး" },
+          { "township_id": 3, "township_name": "ဖာပွန်" },
+          { "township_id": 4, "township_name": "ဘားအံ" },
+          { "township_id": 5, "township_name": "မြဝတီ" },
+          { "township_id": 6, "township_name": "မြိုင်ကလေး" },
+          { "township_id": 7, "township_name": "လှိုင်ဘွဲ့" },
+          { "township_id": 8, "township_name": "သံတောင်" }
+        ]
+      }
+    ]
+  },
+   {
+    "state_id": 3,
+    "state_name": "ကချင်",
+    "cities": [
+      {
+        "city_id": 1,
+        "city_name": "ကချင်",
+        "townships": [
+          { "township_id": 1, "township_name": "ခေါင်လန်ဖူး" },
+          { "township_id": 2, "township_name": "ချီဗွေ" },
+          { "township_id": 3, "township_name": "ဆော့လော်" },
+          { "township_id": 4, "township_name": "ဆွမ်ပရာဘွမ်" },
+          { "township_id": 5, "township_name": "တနိုင်း" },
+          { "township_id": 6, "township_name": "နမ္ဗတီး" },
+          { "township_id": 7, "township_name": "နောင်မွန်း" },
+          { "township_id": 8, "township_name": "ပူတာအို" },
+          { "township_id": 9, "township_name": "ဖားကန့်" },
+          { "township_id": 10, "township_name": "ဗန်း‌မော်" },
+          { "township_id": 11, "township_name": "မချမ်းဘော" },
+          { "township_id": 12, "township_name": "မိုးကောင်း" },
+          { "township_id": 13, "township_name": "မိုးညှင်း" },
+          { "township_id": 14, "township_name": "မိုးမောက်" },
+          { "township_id": 15, "township_name": "မံစီ" },
+          { "township_id": 16, "township_name": "မြစ်ကြီးနား" },
+          { "township_id": 17, "township_name": "ရွှေကူ" },
+          { "township_id": 18, "township_name": "ဝိုင်းမော်" },
+          { "township_id": 19, "township_name": "အင်ဂျန်းယန်" },
+        ]
+      }
+    ]
+  },
+  {
+    "state_id": 4,
+    "state_name": "ချင်း",
+    "cities": [
+      {
+        "city_id": 1,
+        "city_name": "ချင်း",
+        "townships": [
+          { "township_id": 1, "township_name": "ကန်ပက်လက်" },
+          { "township_id": 2, "township_name": "တီးတိန်" },
+          { "township_id": 3, "township_name": "တွန်းဇံ" },
+          { "township_id": 4, "township_name": "ထန်တလန်" },
+          { "township_id": 5, "township_name": "ပလက်ဝ" },
+          { "township_id": 6, "township_name": "ဖလမ်း" },
+          { "township_id": 7, "township_name": "မင်းတပ်" },
+          { "township_id": 8, "township_name": "မတူပီ" },
+          { "township_id": 9, "township_name": "ဟားခါး" },
+        ]
+      }
+    ]
+  },
+    {
+    "state_id": 5,
+    "state_name": "စစ်ကိုင်း",
+    "cities": [
+      {
+        "city_id": 1,
+        "city_name": "စစ်ကိုင်း",
+        "townships": [
+          { "township_id": 1, "township_name": "ကန့်ဘလူ" },
+          { "township_id": 2, "township_name": "ကန်နီ" },
+          { "township_id": 3, "township_name": "ကလေးဝ" },
+          { "township_id": 4, "township_name": "ကသာ" },
+          { "township_id": 5, "township_name": "ကောလင်း" },
+          { "township_id": 6, "township_name": "ကျွန်းလှ" },
+          { "township_id": 7, "township_name": "ခင်ဦး" },
+          { "township_id": 8, "township_name": "ခန္တီး" },
+          { "township_id": 9, "township_name": "စစ်ကိုင်း" },
+          { "township_id": 10, "township_name": "တန့်ဆည်" },
+          { "township_id": 11, "township_name": "တမူး" },
+          { "township_id": 12, "township_name": "ထီးချိုင့်" },
+          { "township_id": 13, "township_name": "နန်းယွန်း" },
+          { "township_id": 14, "township_name": "ပင်လည်ဗူး" },
+          { "township_id": 15, "township_name": "ဖောင်းပြင်" },
+          { "township_id": 16, "township_name": "ဗန်းမောက်" },
+          { "township_id": 17, "township_name": "ဘုတလင်" },
+          { "township_id": 18, "township_name": "မုံရွာ" },
+          { "township_id": 19, "township_name": "မော်လိုက်" },
+          { "township_id": 20, "township_name": "မြင်းခြံ" },
+          { "township_id": 21, "township_name": "မြိုင်" },
+          { "township_id": 22, "township_name": "ရွှေဘို" },
+          { "township_id": 23, "township_name": "လဟယ်" },
+          { "township_id": 24, "township_name": "လေရှီး" },
+        ]
+      }
+    ]
+  },
+  {
+    "state_id": 6,
+    "state_name": "တနင်္သာရီ",
+    "cities": [
+      {
+        "city_id": 1,
+        "city_name": "တနင်္သာရီ",
+        "townships": [
+          { "township_id": 1, "township_name": "ကော့သောင်း" },
+          { "township_id": 2, "township_name": "ကျွန်းစု" },
+          { "township_id": 3, "township_name": "တနင်္သာရီ" },
+          { "township_id": 4, "township_name": "ထားဝယ်" },
+          { "township_id": 5, "township_name": "ပုလော" },
+          { "township_id": 6, "township_name": "ဘုတ်ပြင်း" },
+          { "township_id": 7, "township_name": "မောင်းမကန်" },
+          { "township_id": 8, "township_name": "မြိတ်" },
+          { "township_id": 9, "township_name": "ရေဖြူ" },
+        ]
+      }
+    ]
+  },
+   {
+    "state_id": 7,
+    "state_name": "နေပြည်တော်",
+    "cities": [
+      {
+        "city_id": 1,
+        "city_name": "နေပြည်တော်",
+        "townships": [
+          { "township_id": 1, "township_name": "ဇမ္ဗူသီရိ" },
+          { "township_id": 2, "township_name": "ဇေယျာသီရိ" },
+          { "township_id": 3, "township_name": "တပ်ကုန်း" },
+          { "township_id": 4, "township_name": "ဒက္ခိဏသီရိ" },
+          { "township_id": 5, "township_name": "ပုဗ္ဗသီရိ" },
+          { "township_id": 6, "township_name": "ပျဉ်းမနား" },
+          { "township_id": 7, "township_name": "လယ်ဝေး" },
+          { "township_id": 8, "township_name": "ဥတ္တရသီရိ" },
+        ]
+      }
+    ]
+  },
+  {
+    "state_id": 8,
+    "state_name": "ပဲခူး",
+    "cities": [
+      {
+        "city_id": 1,
+        "city_name": "ပဲခူး",
+        "townships": [
+          { "township_id": 1, "township_name": "ကဝ" },
+          { "township_id": 2, "township_name": "ကေတုမဒီ" },
+          { "township_id": 3, "township_name": "ကျောက်ကြီး" },
+          { "township_id": 4, "township_name": "ကျောက်တံခါး" },
+          { "township_id": 5, "township_name": "ကြို့ပင်ကောက်" },
+          { "township_id": 6, "township_name": "ဆွာ" },
+          { "township_id": 7, "township_name": "ဇီးကုန်း" },
+          { "township_id": 8, "township_name": "ညောင်လေးပင်" },
+          { "township_id": 9, "township_name": "တောကျွဲအင်း" },
+          { "township_id": 10, "township_name": "တောင်ငူ" },
+          { "township_id": 11, "township_name": "ထန်းတစ်ပင်" },
+          { "township_id": 12, "township_name": "ဒိုက်ဦး" },
+          { "township_id": 13, "township_name": "နတ်တလင်း" },
+          { "township_id": 14, "township_name": "ပန်းတောင်း" },
+          { "township_id": 15, "township_name": "ပုတီးကုန်း" },
+          { "township_id": 16, "township_name": "ပေါက်ခေါင်း" },
+          { "township_id": 17, "township_name": "ပေါင်းတည်" },
+          { "township_id": 18, "township_name": "ပဲခူး" },
+          { "township_id": 19, "township_name": "ပဲနွယ်ကုန်း" },
+          { "township_id": 20, "township_name": "ပြည်" },
+          { "township_id": 21, "township_name": "ပြွန်တန်ဆာ" },
+          { "township_id": 22, "township_name": "ဖြူး" },
+          { "township_id": 23, "township_name": "မင်းလှ" },
+          { "township_id": 24, "township_name": "မိုးညို" },
+          { "township_id": 25, "township_name": "ရေတာရှည်" },
+          { "township_id": 26, "township_name": "ရွှေကျင်" },
+          { "township_id": 27, "township_name": "ရွှေတောင်" },
+          { "township_id": 28, "township_name": "လက်ပံတန်း" },
+          { "township_id": 29, "township_name": "ဝေါ" },
+          { "township_id": 30, "township_name": "သနပ်ပင်" },
+          { "township_id": 31, "township_name": "သာဂရ" },
+          { "township_id": 32, "township_name": "သာယာဝတီ" },
+          { "township_id": 33, "township_name": "သုံးဆယ်" },
+          { "township_id": 34, "township_name": "သဲကုန်း" },
+          { "township_id": 35, "township_name": "အင်းမ" },
+          { "township_id": 36, "township_name": "အုတ်တွင်း" },
+          { "township_id": 37, "township_name": "အုတ်ဖို" },
+          { "township_id": 38, "township_name": "ဥသျှစ်ပင်" },
+        ]
+      }
+    ]
+  },
+  {
+    "state_id": 9,
+    "state_name": "မကွေး",
+    "cities": [
+      {
+        "city_id": 1,
+        "city_name": "မကွေး",
+        "townships": [
+          { "township_id": 1, "township_name": "ကံမ" },
+          { "township_id": 2, "township_name": "ချောက်" },
+          { "township_id": 3, "township_name": "ဂန့်ဂေါ" },
+          { "township_id": 4, "township_name": "ငဖဲ" },
+          { "township_id": 5, "township_name": "စကု" },
+          { "township_id": 6, "township_name": "စလင်း" },
+          { "township_id": 7, "township_name": "စေတုတ္တရာ" },
+          { "township_id": 8, "township_name": "စော" },
+          { "township_id": 9, "township_name": "ဆင်ပေါင်ဝဲ" },
+          { "township_id": 10, "township_name": "ဆိပ်ဖြူ" },
+          { "township_id": 11, "township_name": "တောင်တွင်းကြီး" },
+          { "township_id": 12, "township_name": "ထီးလင်း" },
+          { "township_id": 13, "township_name": "နတ်မောက်" },
+          { "township_id": 14, "township_name": "ပခုက္ကူ" },
+          { "township_id": 15, "township_name": "ပေါက်" },
+          { "township_id": 16, "township_name": "ပွင့်ဖြူ" },
+          { "township_id": 17, "township_name": "မကွေး" },
+          { "township_id": 18, "township_name": "မင်းတုန်း" },
+          { "township_id": 19, "township_name": "မင်းလှ" },
+          { "township_id": 20, "township_name": "မင်းဘူး" },
+          { "township_id": 21, "township_name": "မြိုင်" },
+          { "township_id": 22, "township_name": "ရေစကြို" },
+          { "township_id": 23, "township_name": "ရေနံချောင်း" },
+          { "township_id": 24, "township_name": "လယ်ကိုင်း" },
+          { "township_id": 25, "township_name": "သရက်" },
+          { "township_id": 26, "township_name": "အောင်လံ" },
+        ]
+      }
+    ]
+  },
+   {
+    "state_id": 10,
+    "state_name": "မန္တလေး",
+    "cities": [
+      {
+        "city_id": 1,
+        "city_name": "မန္တလေး",
+        "townships": [
+          { "township_id": 1, "township_name": "ကူမဲ" },
+          { "township_id": 2, "township_name": "ကျောက်ဆည်" },
+          { "township_id": 3, "township_name": "ကျောက်ပန်းတောင်း" },
+          { "township_id": 4, "township_name": "ချမ်းမြသာစည်" },
+          { "township_id": 5, "township_name": "ချမ်းအေးသာဇံ" },
+          { "township_id": 6, "township_name": "ငါန်းဇွန်" },
+          { "township_id": 7, "township_name": "စဉ့်ကိုင်" },
+          { "township_id": 8, "township_name": "စဉ့်ကူး" },
+          { "township_id": 9, "township_name": "ညောင်ဉ်ီး" },
+          { "township_id": 10, "township_name": "တောင်သာ" },
+          { "township_id": 11, "township_name": "တံတားဉ်ီး" },
+          { "township_id": 12, "township_name": "နွားထိုးကြီး" },
+          { "township_id": 13, "township_name": "ပလိပ်" },
+          { "township_id": 14, "township_name": "ပုဂံ" },
+          { "township_id": 15, "township_name": "ပုသိမ်ကြီး" },
+          { "township_id": 16, "township_name": "ပျော်ဘွယ်" },
+          { "township_id": 17, "township_name": "ပြင်ဦးလွင်" },
+          { "township_id": 18, "township_name": "ပြည်ကြီးတံခွန်" },
+          { "township_id": 19, "township_name": "မတ္တရာ" },
+          { "township_id": 20, "township_name": "မလှိုင်" },
+          { "township_id": 21, "township_name": "မဟာအောင်မြေ" },
+          { "township_id": 22, "township_name": "မိတ္ထီလာ" },
+          { "township_id": 23, "township_name": "မိုးကုတ်" },
+          { "township_id": 24, "township_name": "မြင်းခြံ" },
+          { "township_id": 25, "township_name": "မြစ်ငယ်" },
+          { "township_id": 26, "township_name": "မြစ်သား" },
+          { "township_id": 27, "township_name": "ရမည်းသင်း" },
+          { "township_id": 28, "township_name": "ဝမ်းတွင်း" },
+          { "township_id": 29, "township_name": "သပိတ်ကျင်း" },
+          { "township_id": 30, "township_name": "သာစည်" },
+          { "township_id": 31, "township_name": "သဲတော" },
+          { "township_id": 32, "township_name": "ဟန်မြင့်မိုရ်လမ်းခွဲ" },
+          { "township_id": 33, "township_name": "အမရပူရ" },
+          { "township_id": 34, "township_name": "အုန်းချော" },
+          { "township_id": 35, "township_name": "အောင်မြေသာဇံ" },
+        ]
+      }
+    ]
+  },
+   {
+    "state_id": 11,
+    "state_name": "မွန်",
+    "cities": [
+      {
+        "city_id": 1,
+        "city_name": "မွန်",
+        "townships": [
+          { "township_id": 1, "township_name": "ကျိုက္ခမီ" },
+          { "township_id": 2, "township_name": "ကျိုက်ထို" },
+          { "township_id": 3, "township_name": "ကျိုက်မရော" },
+          { "township_id": 4, "township_name": "ချောင်းဆုံ" },
+          { "township_id": 5, "township_name": "ဇင်းကျိုက်" },
+          { "township_id": 6, "township_name": "ပေါင်" },
+          { "township_id": 7, "township_name": "ဘီးလင်း" },
+          { "township_id": 8, "township_name": "မုတ္တမ" },
+          { "township_id": 9, "township_name": "မုဒုံ" },
+          { "township_id": 10, "township_name": "မော်လမြိုင်" },
+          { "township_id": 11, "township_name": "ရေး" },
+          { "township_id": 12, "township_name": "သထုံ" },
+          { "township_id": 13, "township_name": "သုဝဏ္ဏဝတီ" },
+          { "township_id": 14, "township_name": "သံဖြူဇရပ်" },
+        ]
+      }
+    ]
+  },
+     {
+    "state_id": 12,
+    "state_name": "ရခိုင်",
+    "cities": [
+      {
+        "city_id": 1,
+        "city_name": "ရခိုင်",
+        "townships": [
+          { "township_id": 1, "township_name": "ကျောက်တော်" },
+          { "township_id": 2, "township_name": "ကျောက်ဖြူ" },
+          { "township_id": 3, "township_name": "ဂွ" },
+          { "township_id": 4, "township_name": "ငပလီ"},
+          { "township_id": 5, "township_name": "စစ်တွေ" },
+          { "township_id": 6, "township_name": "တောင်ကုတ်" },
+          { "township_id": 7, "township_name": "ပုဏ္ဏားကျွန်း" },
+          { "township_id": 8, "township_name": "မင်းပြား" },
+          { "township_id": 9, "township_name": "မာန်အောင်" },
+          { "township_id": 10, "township_name": "မြေပုံ" },
+          { "township_id": 11, "township_name": "မြောက်ဦး" },
+          { "township_id": 12, "township_name": "ရသေ့တောင်" },
+          { "township_id": 13, "township_name": "သံတွဲ" },
+          { "township_id": 14, "township_name": "အမ်း" },
+        ]
+      }
+    ]
+  },
+  {
+    "state_id": 13,
+    "state_name": "ရန်ကုန်",
+    "cities": [
+      {
+        "city_id": 1,
+        "city_name": "ရန်ကုန်",
+        "townships": [
+          { "township_id": 1, "township_name": "ကမာရွတ်" },
+          { "township_id": 2, "township_name": "ကျောက်တံတား" },
+          { "township_id": 3, "township_name": "ကြည့်မြင်တိုင်" },
+          { "township_id": 4, "township_name": "စမ်းချောင်း" },
+          { "township_id": 5, "township_name": "တာမွေ" },
+          { "township_id": 6, "township_name": "တောင်ဒဂုံ" },
+          { "township_id": 7, "township_name": "တောင်ဥက္ကလာ" },
+          { "township_id": 8, "township_name": "ထောက်ကြံ့ " },
+          { "township_id": 9, "township_name": "ဒဂုံ" },
+          { "township_id": 10, "township_name": "ဒဂုံဆိပ်ကမ်း" },
+          { "township_id": 11, "township_name": "ဒေါပုံ" },
+          { "township_id": 12, "township_name": "ပန်းပဲတန်း" },
+          { "township_id": 13, "township_name": "ပုဇွန်တောင်" },
+          { "township_id": 14, "township_name": "ဗဟန်း" },
+          { "township_id": 15, "township_name": "ဗိုလ်တစ်ထောင်" },
+          { "township_id": 16, "township_name": "မင်္ဂလာတောင်ညွှန့်" },
+          { "township_id": 17, "township_name": "မင်္ဂလာဒုံ" },
+          { "township_id": 18, "township_name": "မရမ်းကုန်း" },
+          { "township_id": 19, "township_name": "မြောက်ဒဂုံ" },
+          { "township_id": 20, "township_name": "မြောက်ဥက္ကလာပ " },
+          { "township_id": 21, "township_name": "မှော်ဘီ" },
+          { "township_id": 22, "township_name": "ရန်ကင်း" },
+          { "township_id": 23, "township_name": "ရွှေပြည်သာ" },
+          { "township_id": 24, "township_name": "လမ်းမတော်" },
+          { "township_id": 25, "township_name": "လသာ" },
+          { "township_id": 26, "township_name": "လှိုင်" },
+          { "township_id": 27, "township_name": "လှိုင်သာယာ" },
+          { "township_id": 28, "township_name": "လှိုင်သာယာ(FMI အိမ်ရာ)" },
+          { "township_id": 29, "township_name": "လှိုင်သာယာ(ကျန်စစ်သား အိမ်ရာ)" },
+          { "township_id": 30, "township_name": "လှိုင်သာယာ(ထီးလှိုင်ရှင် အိမ်ရာ)" },
+          { "township_id": 31, "township_name": "လှိုင်သာယာ(နဝဒေး အိမ်ရာ)" },
+          { "township_id": 32, "township_name": "လှိုင်သာယာ(ပန်းလှိုင်ဂေါက်ကွင်း အိမ်ရာ)" },
+          { "township_id": 33, "township_name": "သင်္ဃန်းကျွန်း" },
+          { "township_id": 34, "township_name": "သန်လျင်(စတားစတီး)" },
+          { "township_id": 35, "township_name": "သာကေတ" },
+          { "township_id": 36, "township_name": "အင်းစိန်" },
+          { "township_id": 37, "township_name": "အရှေ့ဒဂုံ" },
+          { "township_id": 38, "township_name": "အလုံ" },
+        ]
+      }
+    ]
+  },
+    {
+    "state_id": 14,
+    "state_name": "ရှမ်း",
+    "cities": [
+      {
+        "city_id": 1,
+        "city_name": "ရှမ်း",
+        "townships": [
+          { "township_id": 1, "township_name": "ကလော" },
+          { "township_id": 2, "township_name": "ကုန်းကြမ်း" },
+          { "township_id": 3, "township_name": "ကျောက်မဲ" },
+          { "township_id": 4, "township_name": "ကျေးသီး" },
+          { "township_id": 5, "township_name": "ကွန်ဟိန်း" },
+          { "township_id": 6, "township_name": "ကွမ်းလုံ" },
+          { "township_id": 7, "township_name": "ဆီဆိုင်" },
+          { "township_id": 8, "township_name": "ညောင်ရွှေ " },
+          { "township_id": 9, "township_name": "တန့်ယန်း" },
+          { "township_id": 10, "township_name": "တောင်ကြီး" },
+          { "township_id": 11, "township_name": " နမ့်ခမ်း" },
+          { "township_id": 12, "township_name": "နမ့်စန်" },
+          { "township_id": 13, "township_name": "နမ့်ဆန်" },
+          { "township_id": 14, "township_name": "နမ္မတူ" },
+          { "township_id": 15, "township_name": "နောင်ချို" },
+          { "township_id": 16, "township_name": "ပင်လုံ" },
+          { "township_id": 17, "township_name": "ပင်လောင်း" },
+          { "township_id": 18, "township_name": "ပင်းတယ" },
+          { "township_id": 19, "township_name": "ပန်ဆန်း" },
+          { "township_id": 20, "township_name": "ပန်ဝိုင် " },
+          { "township_id": 21, "township_name": "ဖယ်ခုံ" },
+          { "township_id": 22, "township_name": "မက်မန်း" },
+          { "township_id": 23, "township_name": "မန်တုံ" },
+          { "township_id": 24, "township_name": "မဘိမ်း" },
+          { "township_id": 25, "township_name": "မိုင်းကိုင်" },
+          { "township_id": 26, "township_name": "မိုင်းခတ်" },
+          { "township_id": 27, "township_name": "မိုင်းဆတ်" },
+          { "township_id": 28, "township_name": "မိုင်းတုံ" },
+          { "township_id": 29, "township_name": "မိုင်းပန်" },
+          { "township_id": 30, "township_name": "မိုင်းပြင်း" },
+          { "township_id": 31, "township_name": "မိုင်းဖြတ်" },
+          { "township_id": 32, "township_name": "မိုင်းမော" },
+          { "township_id": 33, "township_name": "မိုင်းယင်း" },
+          { "township_id": 34, "township_name": "မိုင်းယောင်း" },
+          { "township_id": 35, "township_name": "မိုင်းရယ်" },
+          { "township_id": 36, "township_name": "မိုင်းရှူး" },
+          { "township_id": 37, "township_name": "မိုင်းလား" },
+          { "township_id": 38, "township_name": "မိုးနဲ" },
+          { "township_id": 39, "township_name": "မိုးမိတ်" },
+          { "township_id": 40, "township_name": "မူဆယ်" },
+          { "township_id": 41, "township_name": "မောက်မက်" },
+          { "township_id": 42, "township_name": "ရပ်စောက်" },
+          { "township_id": 43, "township_name": "ရွာငံ" },
+          { "township_id": 44, "township_name": "ရွှေညောင်" },
+          { "township_id": 45, "township_name": "လင်းခေး" },
+          { "township_id": 46, "township_name": "လားရှိုး" },
+          { "township_id": 47, "township_name": "လဲချား" },
+          { "township_id": 48, "township_name": "လွိုင်လင်" },
+          { "township_id": 49, "township_name": "သိန္ဒီ" },
+          { "township_id": 50, "township_name": "သီပေါ" },
+          { "township_id": 51, "township_name": "ဟိုပင်" },
+          { "township_id": 52, "township_name": "ဟိုပုန်း" },
+          { "township_id": 53, "township_name": "ဟဲဟိုး" },
+          { "township_id": 54, "township_name": "အောင်ပန်း" },
+          { "township_id": 55, "township_name": "အေးသာယာ" },
+        ]
+      }
+    ]
+  },
+   {
+    "state_id": 15,
+    "state_name": "ဧရာဝတီ",
+    "cities": [
+      {
+        "city_id": 1,
+        "city_name": "ဧရာဝတီ",
+        "townships": [
+          { "township_id": 1, "township_name": "ကျိုက်လတ်" },
+          { "township_id": 2, "township_name": "ကျုံပျော်" },
+          { "township_id": 3, "township_name": "ကျောက်ကုန်း" },
+          { "township_id": 4, "township_name": "ကြံခင်း" },
+          { "township_id": 5, "township_name": "ချောင်းသာ" },
+          { "township_id": 6, "township_name": "ငပုတော" },
+          { "township_id": 7, "township_name": "ငသိုင်းချောင်း" },
+          { "township_id": 8, "township_name": "ဇလွန်" },
+          { "township_id": 9, "township_name": "ညောင်တုန်း" },
+          { "township_id": 10, "township_name": "ဒေးဒရဲ" },
+          { "township_id": 11, "township_name": "ဓနုဖြူ" },
+          { "township_id": 12, "township_name": "ပန်းတနော်" },
+          { "township_id": 13, "township_name": "ပုသိမ်" },
+          { "township_id": 14, "township_name": "ဖျာပုံ" },
+          { "township_id": 15, "township_name": "ဘိုကလေး" },
+          { "township_id": 16, "township_name": "မအူပင်" },
+          { "township_id": 17, "township_name": "မော်ကျွန်း" },
+          { "township_id": 18, "township_name": "မြန်အောင်" },
+          { "township_id": 19, "township_name": "မြောင်းမြ" },
+          { "township_id": 20, "township_name": "ရဲကြီး" },
+          { "township_id": 21, "township_name": "လပ္ပတ္တာ" },
+          { "township_id": 22, "township_name": "လေးမျက်နှာ" },
+          { "township_id": 23, "township_name": "ဝါးခယ်မ" },
+          { "township_id": 24, "township_name": "သာပေါင်း" },
+          { "township_id": 25, "township_name": "ဟင်္သတ" },
+          { "township_id": 26, "township_name": "အင်္ဂပူ" },
+          { "township_id": 27, "township_name": "အိမ်မဲ" },
+        ]
+      }
+    ]
+  },
+]
+
